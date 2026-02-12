@@ -1,0 +1,5 @@
+{
+  "name": "Smart Study Planner",
+  "description": "An AI-powered study planner that generates personalized daily schedules based on your exams and subject difficulty using Gemini 2.5.",
+  "requestFramePermissions": []
+}
